@@ -202,3 +202,18 @@ filterCategory.addEventListener("change", render);
 
 resetForm();
 render();
+
+// Export all expenses as a CSV file
+function exportCSV() {
+  const header = ["Title", "Amount", "Category", "Date"];
+  const rows = expenses.map((e) => [e.title, e.amount, e.category, e.date]);
+  const csv = [header, ...rows]
+    .map((row) => row.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","))
+    .join("\n");
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+  link.download = "expenses.csv";
+  link.click();
+  showToast("Exported " + expenses.length + " expenses");
+}
+document.getElementById("exportBtn").addEventListener("click", exportCSV);
