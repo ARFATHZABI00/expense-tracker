@@ -132,3 +132,5 @@ input:focus, select:focus { outline: 2px solid var(--primary); border-color: tra
   .filters input, .filters select { flex: 1; min-width: 0; }
   .expense-amount { min-width: auto; }
 }
+
+.app-footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 0 16px 28px; }
