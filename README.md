@@ -16,6 +16,10 @@ Also includes:
 - Data saved in the browser's `localStorage` (stays after refresh)
 - Responsive design for mobile and desktop
 
+## Version
+
+v1.1 – footer added, CSV export coming soon.
+
 ## Tech stack
 
 - HTML5
